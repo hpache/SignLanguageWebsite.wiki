@@ -4,5 +4,6 @@ This wiki is meant to be an extension of the first README.md file. The whole pur
 
 1. Project requirements and timeline
 2. Project Development plan
-3. Resources and documentation
+3. Resources
+4. Documentation
 
