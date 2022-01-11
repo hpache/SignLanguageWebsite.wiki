@@ -1,7 +1,3 @@
-# Resources
-
-This page will contain resources for this project since there are a lot...
-
 ## Project Shuwa
 
 Project Shuwa is a pretty neat project dedicated to teaching people JSL and HKSL through a web interface. They used TensorFlow.js along with like 4 other models which recognize hand gestures, facial expressions, and arm movements all of which are needed for different sign language gestures. The Project Shuwa GitHub repo has a lot of different resources, and it feels like it's all over the place, so I think it would be a good idea to have all those resources in one page.
